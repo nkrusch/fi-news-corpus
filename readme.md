@@ -41,18 +41,18 @@ Jos haluat enemmän tietoa artikkelista, tiedon haku on mahdollista tunnisteen a
 <pre>
 Vuosi   Määrä      Vuosi   Määrä      Vuosi   Määrä
 -----   -----      -----   -----      -----   -----
-2026    44162      2021    38922      2016      157
+2026    48945      2021    38922      2016      157
 2025    48420      2020    42938      2015       66
 2024    44614      2019    48699      2014       18
 2023    45158      2018     9142      2013        1
 2022    40875      2017      249      2012       14
 </pre>
 
-| Yhteensä              | 363435     |
+| Yhteensä              | 368218     |
 |-----------------------|-----------:|
 | Vanhin artikkeli      | 2012-01-01 |
-| Uusin artikkeli       | 2026-10-31 |
-| Tiedostojen lukumäärä | 364        |
+| Uusin artikkeli       | 2026-11-30 |
+| Tiedostojen lukumäärä | 369        |
 
 
 ### Ajanjaksot[^1][^2]
